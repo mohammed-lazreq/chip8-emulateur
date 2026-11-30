@@ -1,0 +1,76 @@
+{
+  "inputs": [
+    "a",
+    "b",
+    "e"
+  ],
+  "gates": [
+    {
+      "id": "g13",
+      "type": "AND",
+      "in": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "g14",
+      "type": "AND",
+      "in": [
+        "e",
+        "g13"
+      ]
+    },
+    {
+      "id": "g21",
+      "type": "NOT",
+      "in": [
+        "e"
+      ]
+    },
+    {
+      "id": "g22",
+      "type": "AND",
+      "in": [
+        "g13",
+        "g21"
+      ]
+    },
+    {
+      "id": "g23",
+      "type": "NOT",
+      "in": [
+        "a"
+      ]
+    },
+    {
+      "id": "g24",
+      "type": "AND",
+      "in": [
+        "g23",
+        "b"
+      ]
+    },
+    {
+      "id": "g25",
+      "type": "NOT",
+      "in": [
+        "b"
+      ]
+    },
+    {
+      "id": "g26",
+      "type": "AND",
+      "in": [
+        "a",
+        "g25"
+      ]
+    }
+  ],
+  "outputs": {
+    "inchange": "g14",
+    "modifie": "g22",
+    "ajoute": "g24",
+    "supprime": "g26"
+  }
+}

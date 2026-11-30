@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    "x",
+    "d"
+  ],
+  "gates": [
+    {
+      "id": "g1",
+      "type": "XOR",
+      "in": [
+        "x",
+        "d"
+      ]
+    }
+  ],
+  "outputs": {
+    "appliquer": "g1"
+  }
+}

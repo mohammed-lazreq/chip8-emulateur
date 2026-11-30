@@ -1,0 +1,16 @@
+{
+  "cas": [
+    {
+      "texte": "123456789",
+      "crc": "CBF43926"
+    },
+    {
+      "texte": "hippopotamus",
+      "crc": "307ACEF5"
+    },
+    {
+      "texte": "upgrade",
+      "crc": "B766741A"
+    }
+  ]
+}
